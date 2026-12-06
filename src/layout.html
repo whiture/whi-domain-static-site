@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{pageTitle}}</title>
+    <meta name="description" content="{{description}}">
+    <link rel="canonical" href="{{canonical}}">
+    <meta property="og:title" content="{{pageTitle}}">
+    <meta property="og:description" content="{{description}}">
+    <meta property="og:url" content="{{canonical}}">
+    <meta property="og:image" content="https://www.whiture.com/images/whiture-logo.png">
+    <meta name="theme-color" content="#090707">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/"><img src="/images/whiture-logo.png" alt="Whiture Applications" width="134" height="52"></a>
+        <nav aria-label="Main">
+          {{nav}}
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+{{content}}
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-cols">
+        <div class="footer-brand">
+          <img src="/images/whiture-logo.png" alt="Whiture Applications" width="134" height="52" loading="lazy">
+          <p>Mobile apps and games from Bengaluru, India.</p>
+        </div>
+        <div>
+          <h2>Browse</h2>
+          <nav aria-label="Categories">
+            {{footerCategories}}
+          </nav>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <nav aria-label="Company">
+            <a href="/p/contact-us.html">Contact Us</a>
+            <a href="/p/privacy.html">Privacy Policy</a>
+            <a href="/p/usage-policy.html">Usage Policy</a>
+          </nav>
+        </div>
+      </div>
+      <div class="wrap footer-legal">
+        <span>&copy; {{year}} Whiture Applications. All rights reserved.</span>
+        <span>App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</span>
+      </div>
+    </footer>
+  </body>
+</html>

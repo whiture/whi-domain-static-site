@@ -1,0 +1,433 @@
+[
+  {
+    "slug": "ludo-classic",
+    "name": "Ludo Classic",
+    "tagline": "The classic wooden-board Ludo. Play offline, or online with friends.",
+    "categories": [
+      "board"
+    ],
+    "featured": true,
+    "appStore": "https://apps.apple.com/app/id630720558",
+    "description": "NEW: Multiplayer Online with Facebook Friends available now.\n\nCalling all the kings of Ludo game, here is your most popular & most loved Ludo game in its classical form. How often you all wondered if we have a Ludo game in the wooden board? The board that we used to play when we were kids. The very smell of the wood, the sketching of colors, the die (dice) and tokens that will take us back to our childhood days.\n\nI kept this very experience as my goal when I designed the game for you all to cherish those childhood moments. So, get ready and travel back to old days and rule the Ludo kingdom.\n\nABOUT\n\nLudo is a strategy board game for 2 to 4 players and is being widely played in India, Nepal, Algeria and many Asian, Latin, European countries. It is also called as Parchisi, Parcheesi, and Laadhuu. The goal is simple, each player has to race their four tokens from start to finish (home) according to rolls of a single die or dice.\n\nDESIGN\n\nYou got classic wood and neo-Ludo boards (paper & white). The wood board, die & tokens are a timeless design. It gives you a better visual experience and nostalgic feelings. The sketch marks and crystal clear tokens will make us feel the same old classic ludo board.\n\nThe board is the square shape with 3 columns of squares and supports up to 4 players (2, 3 & 4 players in combination with Computer). Each player will take one color from bright yellow, green, red and blue. You can also assign all players as Computer and quietly watch each, it is quite a lot fun. :)\n\nDIE ROLLING\n\nI built an entirely new physics engine for die-rolling mechanics that will simulate the real-time rolling of a die or dice. The physics behind die-rolling was very challenging and I am proud to be the first one to implement. This will make it look like a 3D Ludo game.\n\nSETTINGS\n\nIt has an extensive set of game settings. You can play a match in 100s of variations to favor your own country rules. Some of them include,\n\nStar Squares (safer)\nBarrier Squares (Squares that will stop opponents to pass by)\nHome Squares (Entering without returning opponent tokens)\nMagic No (Die result that makes a staged token to enter its starting square)\nToken Moving & Die Rolling Speed\n\nOFFLINE\n\nOptions to play with one or more Computer or Players or combination. You can also choose the intelligence of Computer (Trained, Expert and Strategic) to increase the complexity level.\n\nONLINE\n\nPlay with your friends, family or a random player across the world by logging into Game Center / Facebook or as anonymous. You have options to invite your friends or join a match hosted by your facebook and Game Center friends. You can see your total wins & your rank in Global Leaderboards. There are several achievements to unlock in the kingdom of Ludo.\n\nYou can also emote your tokens, and message with your opponents while playing the match.\n\nGAME AI\n\nThe AI behind the game is built, by keeping-in-mind that the outcome of dice is always random and unpredictable whether it is thrown by player or Computer. Computer's intelligence is only to decide which tokens to choose from and to return the opponent's tokens from its squares or not. It doesn't have any control over the outcome/result of the die or dice.\n\nOTHERS\n\nPlayer Names & Colors - Can be manually decided\nLast Played Match - You can quit the game and play from where you left last time\nGame Instructions & Help - Helps you to follow the match easily\nMulti-color dies - One can easily understand who's turn is current\nDecide - Before returning your opponent's tokens in your square\nReal-time die feature - You can have a die or dice on your hand, and toss it. The outcome can be fed back to the game.\nand much more.\n\nPlease leave us your valuable feedbacks & rating, will definitely update the game with the improvements & fix the issues you report.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.ludoorg",
+    "playDownloads": "10M+",
+    "icon": "/images/apps/ludo-classic.jpg"
+  },
+  {
+    "slug": "nila-tamil-calendar",
+    "name": "Nila Tamil Calendar",
+    "tagline": "A Tamil calendar with the classic daily sheet and everyday utility features.",
+    "categories": [
+      "utilities",
+      "tamil"
+    ],
+    "featured": true,
+    "appStore": "https://apps.apple.com/app/id1078089869",
+    "description": "Nila Tamil Calendar 2026 - 2027 is one of my prestigious, closer-to-my-heart project that I wanted to bring to our tamil language lovers. The app will provide number of calendar functionalities and day-to-day utility features.\n\nDAILY SHEET\n\nThe Daily Sheet of our loveable classic layout is being maintained here, so you get a feel of closer-to real life experience with the calendar app, the daily sheet provides all information such as timings, sun rise and sun set time, the day's importance and speciality and more over you will get your 'Rasi Palan' for your horoscope. You will also see a daily proverb as well.\n\nI have, now, added a modern layout, which will give you more information in a better user experience.\n\nMONTHLY SHEET\n\nThe Monthly Sheet provides the same old classic view of our monthly calendars, you will have all festivals marked in the calendar.\n\nANNUAL SHEET\n\nNow, we introduced annual sheet for hollistic view of the year. One can easily track the marriage (muhurtham) days, government holidays, festival days etc.\n\nPANCHANG\n\nFor panchang calendar lovers, we have added the panchang box view where one can find the positions of each planets on a given day, and also find out rasi transitions.\n\nTHIRUKURAL\n\nDaily A Thirukural is implemented, so you get to know our great Valluvan's Kural a day.\n\nHOROSCOPE\n\nYou will also see Rasi Palan for year 2026 & 2027, sani peyarchi, guru peyarchi palan, vaastu saasthiram, manai adi saasthiram, gowri panchangam etc. Now, we have added daily horoscope and monthly horoscope as well.\n\nIMPORTANT DAYS\n\nMarriage Days, Important Ritual Days such as Ammavasai, Pournami, Government Holidays, All Religion Festivals Etc.\n\nTAMIL SIDDHA MEDICINAL TIPS\n\nYou have 1000s of medicinal tips as devised by our great Siddhargal. These are simple medical tips for every one and all age group.\n\nTAMIL JYOTHIDAR NEWS\n\nYou will have daily news on Jyothidam from popular web portal (One India) via RSS Feeds.\n\nBEAUTY TIPS\n\nA set of 1000+ simple tips for maintaining our beauty (face, body, nails & hair) with easy to find & use tips for everyone.\n\nMARRIAGE MATCHING\n\nNow, you can also check the marriage matching between bride & bridegroom's horoscope, you can see all the 10 matchings, their result and importance.\n\nNUMEROLOGY\n\nThis helps you to check your name spelling in accordance with your birth date as per international numerology. You can also check the relevance between two names.\n\nDICTIONARY\n\nNow you can search & find words in our in-built dictionary. It has both Tamil to English and English to Tamil dictionaries.\n\nPROVERBS & WISHES\n\nThese are day-to-day proverbs and wishes we use, I have collected and provided them here. You can read them and share it with everyone.\n\nSHIVA TEMPLES\n\nI have also given the complete details of Shiva Temples in Tamil Nadu, this will be your reference for all the shiva temples and their history and importance.\n\nAND MORE\n\nMoon Phase (For Thithi)\nStar Phase (For Nakshatra)\nUtilities Price List (updated daily)\nTamil Monthly Sheet\nRasi Kattam (Horoscope Generator)\nGowri Panchang (based on the sun-rise time at your place)\nPlanet positions (Sani, Guru and Ragu & Kethu)\nPalmistry\nAudio Books / Stories\nPooja Corner (You can perform Virtual Pooja)\nAanmeegam (Spiritual) Q&A\nParigarams (For majority of life problems)\nDreams & its implications in our life\nMoles & its implications\nKirubananda Vaariyaar Life History\nAPJ Abdul Kalam Life & Speeches\nMandiram for everyday life\nYoga Articles\nFirst Aid\nBaby Names\nCompass\nCalculator\nBMI, EMI Calculator etc.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://cdn.kadalpura.com/tc/iapp/privacy-policy.html",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.tamil.calendar",
+    "playDownloads": "1M+",
+    "icon": "/images/apps/nila-tamil-calendar.jpg"
+  },
+  {
+    "slug": "snakes-and-ladders",
+    "name": "Snakes and Ladders",
+    "tagline": "The classic board game, for offline and online matches with friends and family.",
+    "categories": [
+      "board"
+    ],
+    "featured": true,
+    "appStore": "https://apps.apple.com/app/id626708844",
+    "description": "The best board game, Snakes and Ladders, has now come to your devices for exciting offline and online matches (with your friends, family and also with anonymous players across the world).\n\nA classic board game, Snakes and Ladders (Called Ludo in some places, chutes and ladders in some places), is being played world wide across all age groups when a family or friends gathering for good times. My goal is to bring that exciting moment with this game.\n\nYou can see a better graphics (boards, players and dice), more customisability, clear game play and thus making the game as a best one available for Snakes and Ladders. \n\nThe game has several features which include,\n\n+ 3 types of boards based on complexity (Kids, Expert and Pro)\n+ Upto 4 Players can be played (Play Against System as well)\n+ Play with your friends online via Private Match Rooms\n+ Play with anonymous players across the world via Public Match Rooms\n+ Chat with your opponents while playing the match\n+ Very good graphics thus far for board games\n+ Real-time Dice Throwing Dynamics\n+ Player Names & Avatar Images\n+ Pawn moving real time\n+ You can also change the Magic Number (the dice number which will give you a chance to throw twice) \n\nThe objective of the game is to navigate one's game piece from the start (bottom square) to the finish (top square), helped or hindered by ladders (chutes) and snakes, respectively. \n\nYou can choose 2 or more players as System and you can just watching each System Players throwing dices, moving pawns and winning themselves, it is beautiful to watch as they compete with each other. :)",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.ludov2.free",
+    "playDownloads": "1M+",
+    "icon": "/images/apps/snakes-and-ladders.jpg"
+  },
+  {
+    "slug": "solitaire",
+    "name": "Solitaire",
+    "tagline": "Solitaire with puzzles graded by difficulty, to play offline or online.",
+    "categories": [
+      "board"
+    ],
+    "featured": true,
+    "appStore": "https://apps.apple.com/app/id1417928841",
+    "description": "It is the very first Solitaire app with AI calibrated puzzles having most accurate complexity (more than 10 million puzzles combinations analysed and played by specially designed AI system to calculate the most accurate complexity), so you can master your problem solving skills in Solitaire gradually and accurately.\n\nAlso, a first Solitaire app that lets you lively watch your opponents card movements lively during online matches and chat with them while playing the match.\n\nABOUT\n\nSolitaire or Klondike is one of the best card games for teasing our brains as well as testing our patience. I wanted to give you a classical-looking solitaire game that can be playable with your friends and family or with anyone in the world lively. So I kept this in my mind while developing this game.\n\nFEATURES\n\n•    Head to head Live matches with live chat option\n•    Completely solvable decks (2 trillion combinations card movements)\n•    4 levels of difficulty (AI calibrated, very accurate difficulty levels)\n•    Carefully designed for mobiles and tablets (Clear and Crisp Designs)\n•    Offline game mode (Play anytime, anywhere)\n•    Auto complete option (When you open all the cards, the system can auto-complete the movements for you)\n•    Auto play (You can see how our AI system is solving the card puzzle lively)\n•    Unlimited undo and hints \n•    Both 3 card draw and 1 card draw\n•    And of course, a great gaming experience and clear fun brain exercise\n\nONLINE\n\nYou have the option to play in private room with your friends and family, or you can play as an anonymous player in public rooms with unknown faces from all over the world.\n\nYou and your opponent will be presented with the same deck (same card placements). Your goal is to solve the deck before your opponent does. Trust me, this is a whole lot of fun and challenging experience when you solve the deck in parallel with your opponents.\n\nYou can lively watch as your opponent moves the card on the board, and you can also have a live chat with him/her. You can invite your social media friends to join you solving the solitaire patience game.\n\nDIFFICULTY LEVELS\n\nFour levels of difficulty Easy, Hard, Expert and Master. For those who seek brain challenges, 'Master Difficulty' is specially made for you. Can you prepare your brain to top the Master difficulty?\n\nPLAYER\n\nYou can log in or continue as anonymous player with unique avatar that helps to differentiate you from others and helps in tracking your statistics easily.\n\nLEADER BOARD AND ACHIEVEMENTS\n\nShow where you stand in the world of Solitaire Klondike experts. Try to top the leader board with your immaculate problem solving skills. You can also unlock and earn several surprising achievements while you are on the way to top the charts.\n\nDAILY CHALLENGES\n\nOur daily challenges will engage you with carefully AI crafted solvable decks that will be played all over the world each day. You can always go back and play the past challenges as well.\n\nDESIGN\n\nThe game will give you a classic, crisp and elegant looking cards and boards so that you would feel the real classic cards playing experience through out the game play.\n\nMISCELLANEOUS\n\nIf you cannot solve the solitaire deck, you can let the system to replay the entire deck from the beginning. I believe this feature will help you understand the critical card moves that will up-skill your problem solving skills. You have unlimited undo’s and smart hints (that will show you the best possible move).\n\nThe auto-completing the deck is also available for you once you open up all the closed cards. You have options to play the game in left-handed or right-handed modes.",
+    "icon": "/images/apps/solitaire.jpg"
+  },
+  {
+    "slug": "classic-snake",
+    "name": "Classic Snake",
+    "tagline": "The retro snake game from old Nokia phones.",
+    "categories": [
+      "racing"
+    ],
+    "featured": true,
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.classic.snakes",
+    "playDownloads": "1M+",
+    "description": "Snake is a game where the player maneuvers a line which grows in length, with the line itself being a primary obstacle. There is no standard version of the game. The concept originated in the 1976 arcade game Blockade, and its simplicity has led to many implementations (some of which have the word snake or worm in the title). After a variant was preloaded on Nokia mobile phones in 1998, there was a resurgence of interest in the Snake concept as it found a larger audience. The player controls a dot, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the snake continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail, or another obstacle.",
+    "icon": "/images/apps/classic-snake.png"
+  },
+  {
+    "slug": "tamil-quiz",
+    "name": "Tamil Quiz Game",
+    "tagline": "A quiz game in Tamil.",
+    "categories": [
+      "puzzle",
+      "tamil"
+    ],
+    "featured": true,
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.tamil.apps.cp",
+    "playDownloads": "500K+",
+    "description": "This is an android app I brought to everyone of us to improve our general knowledge in tamil language in an unique way. The app will present 12 questions in tamil in each stage, as you answer correctly, you will progress through next question. Your score will also increase, by the time you answer 12th question correctly, you would have scored 1 crore or Oru Kodi. The app will present all the questions in simple tamil mixed with English terms, so it is easy to read and understood.What are you waiting for, we have added nearly 1000 questions in tamil, you will not see the questions are repeating often. Play as much time you want, and improve your knowledge greatly with this app.",
+    "icon": "/images/apps/tamil-quiz.png"
+  },
+  {
+    "slug": "tamil-english-dictionary",
+    "name": "Tamil to English Dictionary",
+    "tagline": "Find the right English word for a Tamil word.",
+    "categories": [
+      "utilities",
+      "tamil",
+      "english"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.tamil.dictionary",
+    "playDownloads": "500K+",
+    "description": "How often we got stuck with our memory to find the right english words for tamil words? It happens to me several times a day, but never had a handy mobile app to tell me the right english words. Here is what I build for this problem and share it you everyone. This is free android app that comes handy when you get into such situations. This one requires INTERNET connection to pull the data from server. This has a simplest tamil keyboard which you can easily type and the right english words. The app can also be an enabler for you to teach english your self during free time. You can type vegetables, animals, fruits, body parts etc in tamil and get the right english words. I hope this would bring you better experience, I need your feedback to improve this further.You can free download Tamil to English Dictionary book.",
+    "icon": "/images/apps/tamil-english-dictionary.png"
+  },
+  {
+    "slug": "siddha-medicine",
+    "name": "Siddha Medicine in Tamil",
+    "tagline": "A reference to Siddha, the ancient Tamil system of medicine.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "appStore": "https://apps.apple.com/app/id1078843919",
+    "description": "Dear Friends, Here is an app for us to refer one of our great ancients medicine, called Sidhdha (Sidda, Siddha, Sidha) Medicine as devices by our great Siddhar Muddhargal. The app has Siddha Medical tips for every one us. You can browse it by your body part, body problem you are facing or even by medicinal products you have with you.\n\nNow, it has nearly 7000 health tips for everyone of us, you can also share these tips in mail, social media, messages etc by tapping on the medical tip.\n\nYou can also search for a specific word and find all the relevant tips, just to improve the easy of access to the medical tips.\n\nPlease note, the app is basically collection of various Sidhdha references in public internet, books and Sidhdha Medicine consultants. Hence, I will not be liable for any causes on the procedure given in the app. This is general purpose reference for everyone us, should not be treated without authorized (Indian Government) Siddha or Homeopathy or Alopathy practitioner.\n\nOur friend, Ramesh, called me to inform that his company is preserving such authentic Sidhdha medicines and helping 1000s of people through Siddha with no side effects. Interested, please refer www.medisiddh.in for more details.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.tamil.sidhdha",
+    "playDownloads": "500K+",
+    "icon": "/images/apps/siddha-medicine.jpg"
+  },
+  {
+    "slug": "thirukural",
+    "name": "Thirukural",
+    "tagline": "The Thirukural with explanations in Tamil and English.",
+    "categories": [
+      "stories",
+      "tamil",
+      "english"
+    ],
+    "appStore": "https://apps.apple.com/app/id799505428",
+    "description": "This is my first app for all we people. I brought our famous and the great Thirukural to our ipad and iphone devices.\n\nThirukural is considered as the great guide for us to make our lives better. It is a collection of 1330 couplets organised into 133 chapters. Each chapter has a specific subject ranging from \"ploughing a piece of land\" to \"ruling a country\". It preaches simplicity and truth throughout its verses.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.ngo.tamil.thirukural.donate",
+    "playDownloads": "100K+",
+    "icon": "/images/apps/thirukural.jpg"
+  },
+  {
+    "slug": "shiva-temples",
+    "name": "Shiva Temples",
+    "tagline": "A guide to the important Shiva temples of Tamil Nadu.",
+    "categories": [
+      "utilities",
+      "tamil"
+    ],
+    "appStore": "https://apps.apple.com/app/id1078573865",
+    "description": "Dear Friends, I know many of you follow Hindu religion, and this app is for you, especially who are devotees of the lord almighty Shiva (Eswaran, Shiva Perumaan, Parameshwaran etc). The app will basically provides a set of useful information about important Shiva temples in Tamilnadu.\n\nYou will get to know the below details,\n\nThapa Moolavar, Thala Amman, The Temple Proud, Temple Importance, Festivals, Temple Prayers etc. The app is organized in a way that will easily help you to find the temple you want. For e-g, if you are a private company working person, you want promotions in your office, not only hardwork, but also god's grace will help you. You can find a set of Shiva temples which will help you to do prayer specific for that purpose. Same is true for Students, Youngsters, People looking to get married etc.\n\nSo, go ahead and download the app, keep this as your travel companion, where ever you go in Tamilnadu, you can always find a near-by shiva temple using this app, and visit the temple to get Shiva's grace.\n\nPlease note, the information of these temples are gathered from various sources of internet, we have not done any due diligence to verify them. If you find any mis-information, please write a mail to me. I will be happy to correct that.\n\nAs usual, please do leave your valuable comment and rate the app.",
+    "icon": "/images/apps/shiva-temples.jpg"
+  },
+  {
+    "slug": "beauty-tips-tamil",
+    "name": "Beauty Tips in Tamil",
+    "tagline": "Simple home beauty tips using everyday ingredients, in Tamil.",
+    "categories": [
+      "utilities",
+      "tamil"
+    ],
+    "appStore": "https://apps.apple.com/app/id1191717582",
+    "description": "DISCLAIMER\n\nPlease note that the app has only information about day-to-day life items such as Sandal, Mint, Rose Pedals etc and simple remedies. It does not have any information on pharmacy medicines, or any other medicines that should have authorised prescription.\n\nFor any serious health issues, please always be advised to consult the proper practitioner in the respective areas.\n\nABOUT THE APP\n\nThe app is trove of simple home medicinal tips to manage our beauty. Here, the beauty implies on Face, Hair, Eyes, Teeth, Body etc. The tips are very simple to use as they require our day-to-day things to maintain our beauty.\n\nAs they say, first impression is the best impression. With this app, you can make your impression better with your friends, family, colleagues etc.\n\nThe app provides more than 1000 simple tips organised by different body parts, beauty related problems and house remedy items.\n\nBODY PARTS\n\nYou can access the tips by different body parts such as Face, Hair, Skin etc.\n\nBEAUTY PROBLEMS\n\nYou can also browse the tips by beauty related problems such as face scars, pimples, hair loss, oily face etc.\n\nBEAUTY ARTICLES\n\nWe also have given 100+ articles on managing our health & beauty. The articles will inspire confident in you and help you understand some myths about beauty.\n\nSEARCH & SHARE\n\nYou can individually access the tips and share it with your friends & family. Also, you can search with any keywords in tamil and see the related medicinal tips.\n\nI hope, you will all enjoy this app. If you have any suggestions, please write to me.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.tamil.apps.beauty.tips",
+    "playDownloads": "100K+",
+    "icon": "/images/apps/beauty-tips-tamil.jpg"
+  },
+  {
+    "slug": "ganesha-hindi-calendar",
+    "name": "Ganesha Hindi Calendar",
+    "tagline": "A Hindi calendar with daily, monthly and annual sheets and panchang details.",
+    "categories": [
+      "utilities",
+      "hindi"
+    ],
+    "appStore": "https://apps.apple.com/app/id6446895739",
+    "description": "Here, we dedicate our beloved Ganesha Hindi Calendar 2024 app to all hindi language lovers. It contains several information in very simple intutive screens.\n\nFeatures of our Hindi Calendar 2024:-\n\n. Daily Sheet / Monthly Sheet / Annual Sheet Calendar Image of all the dates from January 2024 to December 2024\n. Panchang Information for all the dates from January 2024 to December 2024\n. List of all Indian Government Holidays\n. Hindu Festivals, Christian and Muslim Festival Dates\n. Horoscope, Rasi Predictions for New Year 2024\n. Rewind years 2022, 2023\n. Utilities for BMI Calculator, EMI Calculator, Interest Calculator, Unit Conversion (Area, Length, Energy etc)\n. Latest Price List for Petrol, Diesel, Gold etc \n. Vaastu Shaastra, List of Ashtami-Navami days\n. Hindi Panchang (Tithi, Month, Day, Nakshatra, Rashi, Yoga, Subh Muhurt day, Planet Pravesh Muhurth etc)\n\nYou can use our app in offline also. Still why wait? Let's download. In case of suggestions, please reach out to our official mail id.",
+    "icon": "/images/apps/ganesha-hindi-calendar.jpg"
+  },
+  {
+    "slug": "chandran-malayalam-calendar",
+    "name": "Chandran Malayalam Calendar",
+    "tagline": "A Malayalam calendar with daily, monthly and annual sheets and panchang details.",
+    "categories": [
+      "utilities"
+    ],
+    "appStore": "https://apps.apple.com/app/id6480409524",
+    "description": "Here, we dedicate our beloved Chandran Malayalam Calendar 2024 app to all Keralaites & Malayalam language lovers. It contains several information in very simple intutive screens.\n\nFeatures of our Chandran Malayalam Calendar 2024:-\n\n. Daily Sheet / Monthly Sheet / Annual Sheet Calendar Image of all the dates from January 2024 to December 2024\n. Panchang Information for all the dates from January 2024 to December 2024\n. List of all Indian Government Holidays\n. Hindu Festivals, Christian and Muslim Festival Dates\n. Horoscope, Rasi Predictions for New Year 2024\n. Rewind years 2022, 2023\n. Utilities for BMI Calculator, EMI Calculator, Interest Calculator, Unit Conversion (Area, Length, Energy etc)\n. Latest Price List for Petrol, Diesel, Gold etc \n. Vaastu Shaastra, List of Ashtami-Navami days\n. Malayalam Panchang (Tithi, Month, Day, Nakshatra, Rashi, Yoga, Subh Muhurt day, Planet Pravesh Muhurth etc)\n\nYou can use our app in offline also. Still why wait? Let's download. In case of suggestions, please reach out to our official mail id.",
+    "icon": "/images/apps/chandran-malayalam-calendar.jpg"
+  },
+  {
+    "slug": "india-gk-english",
+    "name": "India GK in English",
+    "tagline": "Multiple-choice general knowledge questions about India.",
+    "categories": [
+      "stories",
+      "english"
+    ],
+    "appStore": "https://apps.apple.com/app/id866934332",
+    "description": "The app is basically a collection general knowledge questions about India. You will have to answer GK questions under each category, multiple choice questions, and you can also see the reference about the answer.\n\nThis app will drastically improves your general knowledge about India. It has the below categories, and each category has about 100 GK Questions.\n\nCurrent Affairs India\nIndian Cinema\nIndian Geography\nIndian History\nIndian Mythology\nIndian Sports\nIndian Leaders\nIndian Rivers\nMiscellaneous\nMountains & Forests in India",
+    "icon": "/images/apps/india-gk-english.jpg"
+  },
+  {
+    "slug": "indian-history-english",
+    "name": "Indian History in English",
+    "tagline": "A pocket encyclopedia of Indian history, from the Stone Age to recent years.",
+    "categories": [
+      "stories",
+      "english"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.en.india.history",
+    "playDownloads": "100K+",
+    "description": "Here is our first application about our great Indian History in English.This mobile app is an Encyclopedia about our country. This mobile application includes the complete information on Indian History from stone age to recent years. This complete book is subdivided into different historical events in chronological orders for the ease of use. This pocket application will provide you the detailed information about great rulers of India, historical battles, man made marvels, Indian dynasties, India's freedom movements and many more in a single place. Also we added the geographical structure of india in detail, other than this we are added some more details like achievement of india in sports, culture, democracy, foreign affairs etc. It means all in a single app. The great rulers of India from Ashoka, Alexander, Vikramaditya, Akbar, Chatrapati Shivaji, Tipu Sultan, Rana Pratap Singh, Maharaja Ranjit Singh and many others, all you will get in your pocket application. Historical battles like battles of Tarain, battles of Panipat, battle of Haldighati, battle of Plassey, Anglo Mysore wars, Anglo Sikh wars, Anglo Maratha wars, Sepoy Mutiny to Indian Freedom struggle everything is included in this single application.The man made marvels like Indus valley civilization, Ellora & Ajanta Caves, Brihadeeswara Temple, Qutub Minar, Taj Mahal, Red-Fort to Victoria Memorial all are covered in this mobile application. India dynasties starting from Nanda Dynasty, Mauryan Dynasty, Chola Dynasty, Sunga Dynasty, Satvahana Dynasty, Kushan Dynasty, Gupta Dynasty, Rastrakuta Dynasty,sisunaaga Dynasty, Slave Dynasty, Khilji Dynasty, Tughlaq Dynasty, Mughal Dynasty, Maratha Empire to Sikh Empire all you will get in one place. You will get the knowledge about India's freedom movement and its great leaders like Mahatma Gandhi, Subhash Chandra Bose, Bhagat Singh etc from our app.",
+    "icon": "/images/apps/indian-history-english.png"
+  },
+  {
+    "slug": "india-history-hindi",
+    "name": "India History in Hindi",
+    "tagline": "The history of India, to read in Hindi.",
+    "categories": [
+      "stories",
+      "hindi"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.apps.hindi.india.history",
+    "playDownloads": "100K+",
+    "description": "Here is our first app on Hindi Reader application, with this app, we are presenting the great Indian history. Our beloved mother India history is very well present in this app. The app comprises of ages of India starting from BC to latest time period until British Rule. You will have all kinds of kingdoms, cultures, places etc covered in this app. To name a few, Ashok The King, Rajput, Mohals, Sultans, Chera, Chola, Pandya, Gupta, Gaurav, Pallava Kings etc.",
+    "icon": "/images/apps/india-history-hindi.png"
+  },
+  {
+    "slug": "motivational-stories-hindi",
+    "name": "Motivational Stories in Hindi",
+    "tagline": "Motivational stories to read in Hindi.",
+    "categories": [
+      "stories",
+      "hindi"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.apps.hindi.motiv",
+    "playDownloads": "100K+",
+    "description": "Here is our first application on Motivational Stories in Hindi. You can r￼ead very interesting and useful life motivating stories through this app.This app will bring you very good experience while reading this Motivational Stories in Hindi. The app is a best android reader application for Hindi, you can see the Hindi texts appearing crystal clear with your android mobiles.",
+    "icon": "/images/apps/motivational-stories-hindi.png"
+  },
+  {
+    "slug": "hindu-vedas-hindi",
+    "name": "Hindu Vedas in Hindi",
+    "tagline": "The Hindu Vedas, to read in Hindi.",
+    "categories": [
+      "stories",
+      "hindi"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.apps.hindi.vedas",
+    "playDownloads": "100K+",
+    "description": "Here is our first application on Hindu Vedas in Hindi. The Sanskrit word véda means \"knowledge, wisdom\" is derived from the root vid- \"to know\". The Vedas are a large body of texts originating in ancient India.The app comprises of Rigveda, Yajurveda, Samaveda, Atarvaveda. This app will bring you very good experience while reading this Hindu Vedas in Hindi. The app is a best android reader application for Hindi, you can see the Hindi texts appearing crystal clear with your android mobiles.",
+    "icon": "/images/apps/hindu-vedas-hindi.png"
+  },
+  {
+    "slug": "history-of-tamil",
+    "name": "The Great History of Tamil",
+    "tagline": "The history of Tamil, to read in Tamil.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.tamil.history",
+    "playDownloads": "100K+",
+    "description": "The Tamils also known as Tamilians or Tamilans, are a Dravidian ethnic group who speak Tamil as their mother tongue and trace their ancestry to the Indian state of Tamil Nadu, the Indian Union territory of Puducherry, or the Northern and Eastern Province of Sri Lanka.Tamil people with a population of about 77 million living around the world are one of the largest and oldest of the existing ethno-linguistic cultural groups of people in the modern world to exist without a state of their own. Tamils comprise 24.87% of the population in Sri Lanka, 5.91% in India, 5.83% in Mauritius, 5% of the population in Singapore and 5.7% of the population in Malaysia.I was thinking for a while about publishing our history in Android. Thanks to Tamil Kalangiyam for collecting the great epics of our ancestors and our great language. I'm sure, we just can't bring our entire history into a mobile or even high storage capacity devices.I'm happy to keep this app updated, please do send me if you have any reference to our tamil historical instances. We will keep this app telling our generations the great history of us.You can free download The Great History of Tamil book",
+    "icon": "/images/apps/history-of-tamil.png"
+  },
+  {
+    "slug": "kamba-ramayanam",
+    "name": "Kamba Ramayanam in Tamil",
+    "tagline": "Kambar's Ramayanam, to read in Tamil.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.tamil.ramayanam",
+    "playDownloads": "100K+",
+    "description": "As requested by most of our friends, bringing you our great epic Ramayanam in your android mobile. You can read the translated kamba ramayanam in Android's best tamil reader app.you can free download Kamba Ramayanam in Tamil book. Please do rate the app, and drop me a mail what do you think. Thanks for our friends who wrote about to me add Ramayanam App.",
+    "icon": "/images/apps/kamba-ramayanam.png"
+  },
+  {
+    "slug": "tanneer-desam",
+    "name": "Tanneer Desam",
+    "tagline": "Vairamuthu's Tanneer Desam, in Tamil.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.apps.tamil.vairamuthu",
+    "playDownloads": "100K+",
+    "description": "\"This is one of the works of Kavingar Vairamuthu, rendered in tamil text engine I built...Special thanks for Project Madurai as this is published by them for free e-distribution and consumption.It was originally published in 1996 as a 24-part series in the tamil weekly magazine Anantha Vikatan.Our sincere thanks go to Kavinjar Vairamuthu for giving permission (through his son Mr. Madhan Karky Vairamuthu ) to release this Etext version free in the Internet and to the Publishers of Anantha Vikatan for providing us with the Etext file of this work. This aRiviyal kaaviyam is about the 'sea odyssey'. KalaivaNNan is the hero; Tamilrojaa is the heroine. A lot of scientific facts about the sea, water,and the universe are sown in this modern poetry(pudhukk kavidhai). The work depicts the adventure of fishermen's life at sea.\"",
+    "icon": "/images/apps/tanneer-desam.png"
+  },
+  {
+    "slug": "tuk-tuk-auto-rickshaw",
+    "name": "Tuk Tuk Auto Rickshaw 3D",
+    "tagline": "Traffic racing in an Indian auto rickshaw.",
+    "categories": [
+      "racing"
+    ],
+    "appStore": "https://apps.apple.com/app/id1044056954",
+    "description": "This is an Indian version of Traffic Racing games, the Tuk Tuk Auto Rickshaw Racing. We all love our tuk-tuk auto rides, that breezy ride on an evening time, on chennai beach roads, or on bangalore garden city roads, or take kolkata / mumbai / delhi roads, we just love the way it gives the traveling experience.\n\nWith this game, we thought of giving a racing experience in a traffic tracks with Tuk Tuk. You will have a realistic indian roads with vehicles approaching you both the ways, your goal is to drive the indian auto through the heavy traffic.\n\nYou have 4 modes of play, with options to steer the vehicle either by tilting your mobile or with on-screen controls.\n\n1. Endless One Way\n2. Endless Two Ways\n3. Time Trials\n4. Police Chase\n\nThe AI of the game is being tested with several age groups to provide real heavy traffic on tracks, so you will feel realistic indian traffic roads.\n\nYou can upgrade your tuk-tuk auto rickshaws by purchasing wheels, you have five different autos to upgrade from.\n\nYou can also share your scores in Game Center Leaderboards, share it with your friends and relatives.",
+    "icon": "/images/apps/tuk-tuk-auto-rickshaw.jpg"
+  },
+  {
+    "slug": "moto-racer",
+    "name": "Moto Racer 3D",
+    "tagline": "A 3D motorbike racing game.",
+    "categories": [
+      "racing"
+    ],
+    "appStore": "https://apps.apple.com/app/id1054784881",
+    "description": "Moto Racing 3D is a fabulous racing game you can find in the store right now. You really have to put your hands on this game to believe how immense the racing experience one can have. \n\nUnlike other racing games, it has several features such as,\n\nLIFE LIKE DRIVING EXPERIENCE\n\nYou will have a real world bike mechanics, gear shifting, wheel balancing, driver adjusting to left and right movements etc. The bike engine is throttled by applying real-world torque based on how long you press the gas pedal. The braking is an excellent system, you will see closer to reality.\n\nREAL TRAFFIC\n\nThe AI based system, specifically designed and tested with several age groups provide the incoming and outgoing traffic for everyone to feel the real road experience with the game. The vehicles are chosen to provide the real world experience on the tracks, you can find police cars, schools vans, trucks, buses etc.\n\nTERRAINS\n\nYou will be treated with the best terrain driving experiences, you will find city roads, townships and bridges on water bodies. The game presents endless tracks that you can keep playing for hours and hours.\n\nCORNERING AND BIKE SHIFTING\n\nNow, you can corner the road curves and perform bike shifting and wheeling in most fun ways.\n\nFIVE DIFFERENT BIKES\n\nYou have bikes starting from 150 CC engines to 650 CC engines, broadly covering commuter bikes, sports bikes, sports tourer and super bikes as you upgrade your racing skills.\n\nUPGRADE SYSTEM\n\nYou can upgrade your bikes,wheels (which provides better handling, braking based on wheel sizes), and shifting system.\n\nFOUR MODES OF PLAY\n\nYou have options to try your skills on One way traffic, two ways traffic, time trial modes and Police Chase mode.\n\nCONTROLS\n\nYou have on-screen controls for acceleration, braking, left and right steering movement. Also, you can enable your device accelerometer control for steering in the game settings.\n\nSo, what are you waiting for, go and take the wheels, drive bumper to bumper on traffic vehicles, burn some tire tirelessly. As you race through various levels, you will learn most of the bike driving concepts. The scoring system is based on how many miles you travel along with how close you are with respect to the traffic vehicles.\n\nYou can post your score on social leaderboards to let your friends know, compete with them on who drives long and unlocks several achievements. Last but not least, the bikes will give you top speed ranging from 85 KMPH to 200 KMPH.\n\nOn your real bikes, we advise you to take proper gears, follow your country's respective rules and driving responsibly, remember the great power always come with great responsibility.\n\nDrive safe, play this game when you go insane on driving crazy.\n\nPlease do leave your valuable comments and ratings to us, that will help us to add more updates to the game in future releases.",
+    "icon": "/images/apps/moto-racer.jpg"
+  },
+  {
+    "slug": "space-defence",
+    "name": "Space Defence",
+    "tagline": "A retro-style space shooter with five levels.",
+    "categories": [
+      "racing"
+    ],
+    "appStore": "https://apps.apple.com/app/id1002353690",
+    "description": "Here is my game for those who loves to travel back to your school days, remember those old school Space Defence game on game consoles? The game will give you the same feel and experience of retro style nostalgic games.\n\nYou have five different levels, at each level, you will have to fight through your enemy aircrafts by shooting / firing them, with out getting hit by the enemy missiles. Finally you will meet a giant Space Craft who is a villain to fight for.\n\nWhat are you waiting for, download the game, get lost yourself on time travel game, get drenched into the memories of our old school games.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.whiture.games.spaceage",
+    "playDownloads": "100K+",
+    "icon": "/images/apps/space-defence.jpg"
+  },
+  {
+    "slug": "match-box-puzzle",
+    "name": "Match Box Puzzle",
+    "tagline": "Move the pieces to form a square. Around 200 puzzles.",
+    "categories": [
+      "puzzle"
+    ],
+    "appStore": "https://apps.apple.com/app/id1009293677",
+    "description": "Wonder a simple and neat puzzle that exercises your brain? Here is a simple yet neat puzzle that helps you to glued to your mobile to kill your time.\n\nThe puzzle is super simple, you will have to move puzzle pieces to board to form a square. But it is not easy one to crack though. As you move different pieces, you will arrive different combinations to form or match a box.\n\nThe game has around 200 puzzles to solve. Go ahead and download the game and let me know what you feel of it.",
+    "icon": "/images/apps/match-box-puzzle.jpg"
+  },
+  {
+    "slug": "coin-matcher-puzzle",
+    "name": "Coin Matcher Puzzle",
+    "tagline": "Match pairs of coins by colour and number. Around 300 puzzles.",
+    "categories": [
+      "puzzle"
+    ],
+    "appStore": "https://apps.apple.com/app/id1007528870",
+    "description": "Here is a puzzle game to kill our time. The game is very simple and intuitive, you should match the pair chips / coins of same color and same number. While matching the chips / coins, ensure you cover all the empty cells.\n\nThe game has around 300 puzzles, and three type of boards (5 X 5, 6 X 6, 7 X 7). As you solve through puzzles, the complexity also increases.\n\nPlease do rate the app and leave your valuable review comments.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.console.apps.coin.matcher",
+    "playDownloads": "10K+",
+    "icon": "/images/apps/coin-matcher-puzzle.jpg"
+  },
+  {
+    "slug": "bhagavad-gita-hindi",
+    "name": "Bhagavad Gita in Hindi",
+    "tagline": "The Bhagavad Gita, to read in Hindi.",
+    "categories": [
+      "stories",
+      "hindi"
+    ],
+    "status": "rebuilding",
+    "description": "Here is our first app on Hindi Reader application, with this app, we are presenting the great Bhagavad Gita in Hindi. The Bhagavad Gita literally meaning The Song of the Bhagavan.The Bhagavad Gita presents a synthesis of the Brahmanical concept of Dharma, theistic bhakti, the yogic ideals of moksha through jnana, bhakti, karma, and Raja Yoga and Samkhya philosophy.This app will bring you very nice experience while reading this Bhagavad Gita in Hindi. The app is a best android reader application for Hindi, you can see the Hindi texts appearing crystal clear with your android mobiles.",
+    "icon": "/images/apps/bhagavad-gita-hindi.webp"
+  },
+  {
+    "slug": "ramayan-hindi",
+    "name": "Ramayan in Hindi",
+    "tagline": "The Ramayan, to read in Hindi.",
+    "categories": [
+      "stories",
+      "hindi"
+    ],
+    "status": "rebuilding",
+    "description": "Here is our first application about Ramayan in Hindi.Traditionally, the Ramayana is attributed to Valmiki. The Hindu tradition is unanimous in its agreement that the poem is the work of a single poet; the sage Valmiki, a contemporary of Rama and a peripheral actor in the drama. The story's original version in Sanskrit is known as Valmiki Ramayana.According to Hindu tradition—and according to the Ramayana itself—the Ramayana belongs to the genre of itihāsa like the Mahabharata. The definition of itihāsa is a narrative of past events(purāvṛtta) which includes teachings on the goals of human life. According to Hindu tradition, the Ramayana takes place during a period of time known as Treta Yuga.There has been discussion as to whether the first and the last chapters of Valmiki's Ramayana were composed by the original author. Most Hindus still believe they are integral parts of the book, in spite of some style differences and narrative contradictions between these two chapters and the rest of the book.This great story is made available on this application for the first time. It is a humble attempt made by whiture studios to present it in this way to facilitate easy reference. One would derive great pleasure by just reading the Hindi version as it keeps intact the storyline. Please do rate the app, and drop me a mail what do you think. Thanks for all.",
+    "icon": "/images/apps/ramayan-hindi.webp"
+  },
+  {
+    "slug": "mahabharatham-tamil",
+    "name": "Mahabharatham in Tamil",
+    "tagline": "The Mahabharatham epic, to read in Tamil.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "status": "rebuilding",
+    "description": "Mahabharat is a epic narrative about the great Kurukshetra War and the fates of the Kaurava and the Pandava princes.The plot of mahabharat was originally written by Maharshi Vyasa. However the general myth is that the Mahabharat was dictated to Lord Ganesha by Maharshi Vyasa.",
+    "icon": "/images/apps/mahabharatham-tamil.webp"
+  },
+  {
+    "slug": "panchatantra-tamil",
+    "name": "Pancha Tantra Stories in Tamil",
+    "tagline": "The Panchatantra fables, to read in Tamil.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "status": "rebuilding",
+    "description": "The Panchatantra is an ancient Indian collection of interrelated animal fables in verse and prose, arranged within a frame story. The original Sanskrit work, which some scholars believe was composed around the 3rd century BCE, is attributed to Vishnu Sharma. It is based on older oral traditions, including \"animal fables that are as old as we are able to imagine\".How often as kids we used to read/hear/being told lots of mayajala stories, those magic moments with Panchatantra stories. With this app, I want to bring that effect in every one of you. You should read the stories at your bed time, so that you will feel your kids days with the same magical moments.",
+    "icon": "/images/apps/panchatantra-tamil.webp"
+  },
+  {
+    "slug": "akbar-birbal-tamil",
+    "name": "Akbar Birbal Stories in Tamil",
+    "tagline": "Akbar and Birbal folk tales, to read in Tamil.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "status": "rebuilding",
+    "description": "Here we are presenting the stories of Akbar Birbal folk tales. \"Akbar and Birbal\" stories show a very healthy relations between of a Hindu narrator and a Mughal ruler. Birbal Stories are very famous and popular in India among all ages of people as they carry priceless wisdom, wit and knowledge. This app will bring you very nice experience while reading these humorous stories. As well as this app will remember our childhood school days memories. The app is a best android reader application for Tamil, you can see the Tamil texts appearing crystal clear with your android mobiles.",
+    "icon": "/images/apps/akbar-birbal-tamil.webp"
+  },
+  {
+    "slug": "abdul-kalam",
+    "name": "Dr APJ Abdul Kalam",
+    "tagline": "The life of Dr A. P. J. Abdul Kalam.",
+    "categories": [
+      "stories",
+      "tamil"
+    ],
+    "status": "rebuilding",
+    "description": "Avul Pakir Jainulabdeen \"A. P. J.\" Abdul Kalam (15 October 1931 – 27 July 2015) was the 11th President of India from 2002 to 2007.Kalam was also part of the INCOSPAR committee working under Vikram Sarabhai, the renowned space scientist.This app belongs to our great former Indian President Dr APJ Abdul Kalam. This app will bring you very nice experience while reading Kalam's early life, career ...He was a scientist, writer, teacher, President . He wrote Agni Siragugal, India 2012, ...The app has features such as you can change layout mode (Night, Day, Classic and Modern), change font size, add bookmarks etc. Please do rate the app and let us know your feedback.You can free download Dr APJ Abdul Kalam application",
+    "icon": "/images/apps/abdul-kalam.webp"
+  },
+  {
+    "slug": "tamil-news",
+    "name": "Tamil News",
+    "tagline": "Tamil news in a comfortable reading layout.",
+    "categories": [
+      "utilities",
+      "tamil"
+    ],
+    "status": "rebuilding",
+    "description": "Dear Friends, Here is my android app that will help you to read tamil news on your android mobile devices. The app has a better reading layout than any tamil news app you can find. The app gives you the best news reading experience, you can view the news in three different layouts, (Text Only, Full Screen, Text with Images), the app basically brings RSS feeds of news information from tamil news sites, Dinamalar, The Hindu, Dinakaran, BBC Tamil, Daily Thanthi, Web Dunia, One Tamil, Vikatan, Malai Malar, Google Tamil News, Dinamani and Dinaboomi. So, you will have news from all these news sites in a single app. The news app also provides the categorized view of news information in Headlines, Politics, Cinema, Health etc. You can also add widgets in your mobile home screen, refresh the news information from the widget itself. Also, you can add the news widget in your mobile lock screen as well. Once, I was wondering why can't we tamil people have a best class android applications to read our mother Tamil, So, I started building this app to have very clean and best of the class app experience for everyone of us while reading our mother Tamil.",
+    "icon": "/images/apps/tamil-news.webp"
+  },
+  {
+    "slug": "clocks-wallpaper",
+    "name": "6 Beautiful Clocks Wallpaper",
+    "tagline": "Six realistic clock live wallpapers for the home screen.",
+    "categories": [
+      "utilities"
+    ],
+    "status": "rebuilding",
+    "description": "Here we present 6 Beautiful Clocks which will show your current mobile time in your android home screen... These clocks are very realistic and graphics is really fantastic to see in our mobile, especially, when you are on the go, without unlocking screen, you can see the current time in a beautiful clock. You can set one of the clock in your android home screen. Also, you can have Day, Date, Month and Year displayed on your home screen along with a clock in varieties of formats. The Day, Date, Month and Year display position can also be configured for your convenience. This is a free version of the wallpaper, this will only have two clocks. For all the 6 clocks, please download the paid version of it. Also, request you to leave your valuable comments and ratings...",
+    "icon": "/images/apps/clocks-wallpaper.webp"
+  }
+]
