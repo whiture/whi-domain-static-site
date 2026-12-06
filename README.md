@@ -45,6 +45,8 @@ Pages in `src/pages/` and the category pages are published under `/p/`, matching
 
 www.whiture.com is served by Netlify, which builds this repository on every push to `master` using the settings in `netlify.toml` (build command `npm run build`, publish directory `dist`).
 
-DNS for whiture.com stays at GoDaddy. Only the `www` record points at Netlify; the bare domain forwards to `www` through GoDaddy.
+DNS for whiture.com stays at GoDaddy. Two records point at Netlify: `www` is a CNAME to `whi-domain-static-site.netlify.app`, and the bare domain (`@`) is an A record to Netlify's load balancer, `75.2.60.5`. GoDaddy's domain forwarding is switched off; leave it off, or Netlify cannot renew the certificate for the bare domain.
+
+In Netlify, `www.whiture.com` is the primary domain and `whiture.com` redirects to it. Netlify issues and renews one Let's Encrypt certificate covering both names.
 
 `wrangler.jsonc` is a spare config for deploying the same site as a Cloudflare Worker. It is not used by Netlify.
