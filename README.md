@@ -41,13 +41,10 @@ Each file in `src/pages/` starts with a comment block of `key: value` lines: `ti
 
 Pages in `src/pages/` and the category pages are published under `/p/`, matching the old Blogger URLs (for example `/p/privacy.html`). These URLs are registered with the app stores and linked from inside the apps, so don't rename them.
 
-## Hosting (Cloudflare Workers)
+## Hosting (Netlify)
 
-The site is deployed as a Cloudflare Worker with static assets, built from this repository on every push to `master`. `wrangler.jsonc` tells Cloudflare to serve `dist/`.
+www.whiture.com is served by Netlify, which builds this repository on every push to `master` using the settings in `netlify.toml` (build command `npm run build`, publish directory `dist`).
 
-Build settings in the Cloudflare dashboard:
+DNS for whiture.com stays at GoDaddy. Only the `www` record points at Netlify; the bare domain forwards to `www` through GoDaddy.
 
-- Build command: `npm run build`
-- Deploy command: `npx wrangler deploy`
-
-Cloudflare serves pages without the `.html` ending and redirects the old form, so `/p/privacy.html` forwards to `/p/privacy`. Both work.
+`wrangler.jsonc` is a spare config for deploying the same site as a Cloudflare Worker. It is not used by Netlify.
