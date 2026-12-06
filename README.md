@@ -31,6 +31,7 @@ Edit its entry in `src/apps.json`:
 | `appStore`, `playStore` | Store links; leave out whichever does not apply |
 | `playDownloads` | Optional, for example `1M+`; shown on the app page |
 | `featured` | `true` puts the app in the Featured row on the home page |
+| `accountDeletion` | Optional path to a page explaining how to delete a player account; adds a link on the app page |
 | `status` | `"rebuilding"` marks an app taken down for redevelopment: it shows a notice instead of store links. Remove it and add store links when the app is back |
 
 ## Hand-written pages

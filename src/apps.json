@@ -1,6 +1,7 @@
 [
   {
     "slug": "ludo-classic",
+    "accountDeletion": "/p/ludo-account-deletion.html",
     "name": "Ludo Classic",
     "tagline": "The classic wooden-board Ludo. Play offline, or online with friends.",
     "categories": [

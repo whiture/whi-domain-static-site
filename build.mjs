@@ -262,7 +262,7 @@ function appPage(app) {
 </div></header>
 <div class="wrap section prose">
 ${describe(app.description)}
-<p class="fineprint">See our <a href="/p/privacy.html">Privacy Policy</a> and <a href="/p/usage-policy.html">Usage Policy</a>.</p>
+<p class="fineprint">See our <a href="/p/privacy.html">Privacy Policy</a> and <a href="/p/usage-policy.html">Usage Policy</a>.${app.accountDeletion ? ` To remove your player account, see <a href="${app.accountDeletion}">how to delete your account</a>.` : ""}</p>
 </div>
 ${testimonialSection(app)}`,
   };
