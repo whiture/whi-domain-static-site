@@ -41,7 +41,13 @@ Each file in `src/pages/` starts with a comment block of `key: value` lines: `ti
 
 Pages in `src/pages/` and the category pages are published under `/p/`, matching the old Blogger URLs (for example `/p/privacy.html`). These URLs are registered with the app stores and linked from inside the apps, so don't rename them.
 
-## Hosting (Cloudflare Pages)
+## Hosting (Cloudflare Workers)
+
+The site is deployed as a Cloudflare Worker with static assets, built from this repository on every push to `master`. `wrangler.jsonc` tells Cloudflare to serve `dist/`.
+
+Build settings in the Cloudflare dashboard:
 
 - Build command: `npm run build`
-- Build output directory: `dist`
+- Deploy command: `npx wrangler deploy`
+
+Cloudflare serves pages without the `.html` ending and redirects the old form, so `/p/privacy.html` forwards to `/p/privacy`. Both work.
